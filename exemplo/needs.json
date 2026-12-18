@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "name": "Temporary shelter placement",
+      "kind": "housing",
+      "level": 5,
+      "status": "in_progress",
+      "evidence": 2
+    },
+    {
+      "name": "Health registration card",
+      "kind": "health",
+      "level": 4,
+      "status": "met",
+      "evidence": 3
+    },
+    {
+      "name": "Portuguese course enrollment",
+      "kind": "language",
+      "level": 3,
+      "status": "in_progress",
+      "evidence": 1
+    },
+    {
+      "name": "School enrollment for children",
+      "kind": "education",
+      "level": 4,
+      "status": "open",
+      "evidence": 0
+    },
+    {
+      "name": "Asylum claim legal aid",
+      "kind": "legal",
+      "level": 5,
+      "status": "open",
+      "evidence": 1
+    },
+    {
+      "name": "Work permit guidance",
+      "kind": "legal",
+      "level": 4,
+      "status": "in_progress",
+      "evidence": 0
+    }
+  ]
+}
